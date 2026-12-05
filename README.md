@@ -111,8 +111,11 @@ Hyper-text Tutorial
 Aligning Items
 -https://www.w3schools.com/cssref/css3_pr_align-items.php
 
- If I Had More Time:
+Text Formatting
+-https://www.w3schools.com/css/css_text.asp
 
+
+ If I Had More Time:
 
 If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
 
