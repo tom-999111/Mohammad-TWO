@@ -16,9 +16,11 @@ Page 3:
 
 Witch laughs that are looped and you can't switch off as the idea is as you get further in it gets more annoying and annoyes the user more as they have to listen repetidly whilst working out what to do. Some more gruesome GIFS to symbolise underworld again with a black background to make everything stand out more. As I found on the second page the text was hard to read so hard to add more visible colours so the white symbolises purity.
 
+
 Page 4:
 
 Another underworld option, multiple background to make illusion and distracting again like PETRA and other pages with loads of interaction. As it is a small image it works but I couldn't work out how to do a multiple image if the image is big as it automatically did the multiple due to the pixie GIFs size! However, I actually decided to make it a mix of both with a multiple player card image of a forest character to bring more into the video game aspect of the option storyline.
+
 
 Page 5:
 
@@ -109,12 +111,15 @@ Assets I've Created and Used:
 Research Links I've Used:
 
 Hyper-text Tutorial
+
 -https://www.w3schools.com/html/html_links.asp
 
 Aligning Items
+
 -https://www.w3schools.com/cssref/css3_pr_align-items.php
 
 Text Formatting
+
 -https://www.w3schools.com/css/css_text.asp
 
 
