@@ -26,7 +26,7 @@ Page 5:
 
 Glitchy page where the person might click on to go back to the beginning. I.E. they died like in a video game. I did achieve this as well which is amazing!
 
-I have changed my ideas visibly with the goal and incentive of the treasure chest for an incentive and more error pages for more resistance and struggle to get to the last page!
+I have changed my ideas visibly with the goal and incentive of the treasure chest, for the final page which I didn't mention before, for an incentive and more error pages with resistance and struggle to get to the last page!
 
 My Presentation of Ideas:
 
