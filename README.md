@@ -45,6 +45,7 @@ Functionality is limited from a non-linear perspective by having links that don'
 
  Assets I've Created and Used:
 
+
  -_Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
 
  -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
