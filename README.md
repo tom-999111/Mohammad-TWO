@@ -20,6 +20,10 @@ Functionality is limited from a non-linear perspective by having links that don'
 
  I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
 
+ ------
+ Issues: not spinning gif, forgetting stylesheet not connected changing indivdual colours of words, making links invisble
+The autoplay of audio because it doesn't always work
+
  Context and Summary of Case Studies: 
 
 For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
@@ -141,9 +145,6 @@ https://tom-999111.github.io/Mohammad-TWO/projectfile-04
 
 _________
 
-Issues: not spinning gif, forgetting stylesheet not connected changing indivdual colours of words, making links invisble
-The autoplay of audio because it doesn't always work
-
 a) A link to your website hosted on GitHub Pages
 b) A brief description of your project idea, context, functionality, and any challenges encountered
 c) A summary of relevant case studies from the seminars that influenced your work
@@ -151,26 +152,4 @@ d) A short reflection on how you would further develop the project with more tim
 e) A list of assets you created and any materials sourced online, such as images, sound, video, drawings, or GIFs
  
 _____________________________
-
-Vaneevar Bush creating links between different sites on the internet like how I have created. 
-Internet is an infrastructure - a road system
-Windows 95 consumer exposure
-Tim Berners lee created HTML, at CERN with his "Information Management: A Proposal and Mosiac made net.art popular which is the concept I am following.
-
-
-I followed net.art...
-Hypertext - Ted Nelson
-Vannevar Bush - "As We May Think"
-Wendy Hall and Microosm System - Network of connected media
-ARPANET - networking
-layout
-css
-gif and meme culture 
-animation and loops
-
-
-
-
- and this is a common theme unfortunately. 
-
 
