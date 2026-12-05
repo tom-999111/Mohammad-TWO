@@ -103,9 +103,18 @@ Assets I've Created and Used:
 
 -ZSIH5ZFRTLK7TIDNQ5MNTTE5ZPIPQKVM.gif
 
+Research Links I've Used:
+
+Hyper-text Tutorial
+-https://www.w3schools.com/html/html_links.asp
+
+Aligning Items
+-https://www.w3schools.com/cssref/css3_pr_align-items.php
+
  If I Had More Time:
 
- If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
+
+If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
 
 
 _________
