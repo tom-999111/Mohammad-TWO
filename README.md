@@ -14,7 +14,7 @@ I added a lot more variety with in this page, which is very important to follow 
 
 Page 3:
 
-Wicked laughs were my primal idea that are looped and you can't switch off as the idea is as you get further in, it gets more annoying thus giving the user more as they have to listen repeatidly whilst working out what to do. Ultimately having more gruesome GIFs to symbolise the underworld again with a black background to make everything stand out more. As I found on the second page the same issue of text was hard to read to add more visible colours, so the white symbolises purity.
+Wicked laughs were my primal idea that are looped and you can't switch off as the idea is as you get further in, it gets more annoying thus giving the user more as they have to listen repeatedly whilst working out what to do. Ultimately having more gruesome GIFs to symbolise the underworld again with a black background to make everything stand out more. As I found on the second page the same issue of text was hard to read to add more visible colours, so the white symbolises purity.
 
 
 Page 4:
