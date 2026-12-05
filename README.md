@@ -38,7 +38,7 @@ Functionality is limited from a non-linear perspective by having links that don'
 
  I've encountered many challenges. When first starting out I just couldn't at all make sense of how to place different things within the webpage, but thankfully it worked after several attempts, utilising CSS commands and HTML for the specific different images but text was easier as you could use h1 directly. 
 
- Making GIfs clickable because sometimes when I did the command for <a href> it just made them completley disappear I'm not sure why, but I wanted everything to be a link or interactive so I followed the brief accurately and made the experience more enjoyable and unique to the individual.
+ Making GIfs clickable because sometimes when I did the command for <a href it just made them completley disappear I'm not sure why, but I wanted everything to be a link or interactive so I followed the brief accurately and made the experience more enjoyable and unique to the individual.
  
  After creating autoplay especially on my first page was very glitchy, sometimes it worked, sometimes I had to reinput the code but it can be very temprimental. It is one of the last codes on the list but that was so I could place it in the bottom corner for spacing so I didn't really have an option.
 
