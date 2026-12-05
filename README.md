@@ -30,6 +30,56 @@ Page 5:
 Glitchy page where the person might click on to go back to the beginning. I.E. they died like in a video game.
 
 (NEED TO MENTION GOLD SOMEWHERE?)
+
+
+ Functionality:
+
+Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of video I have utilised youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
+
+ Challenges Encountered:
+
+ I've encountered many challenges. When first starting out I just couldn't at all make sense of how to place different things within the webpage, but thankfully it worked after several attempts, utilising CSS commands and HTML for the specific different images but text was easier as you could use h1 directly. 
+
+ Making GIfs clickable because sometimes when I did the command for <a href> it just made them completley disappear I'm not sure why, but I wanted everything to be a link or interactive so I followed the brief accurately and made the experience more enjoyable and unique to the individual.
+ 
+ After creating autoplay especially on my first page was very glitchy, sometimes it worked, sometimes I had to reinput the code but it can be very temprimental. It is one of the last codes on the list but that was so I could place it in the bottom corner for spacing so I didn't really have an option.
+
+ Additionally other spacing problems I had was when on the black page the blood kept on dispearing when I was moving the others around and couldn't get it back even how hard I tried.
+
+ I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
+
+ Assets I've Created and Used:
+
+ -_Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
+ -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
+ -4TVSVHZGPUPRJUNSN6VARJUWWYCRS5BY.gif
+ -327738__distillerystudio__error_01.wav
+ -493549__original_sound__user-interface-glitch-faulty-error-sound-design-1.wav
+ -878610__qvantor__win-jingle.wav
+ -879567__boynet__short-woohoo-high-pitched-male-cheer-sfx-02.mp3
+ -A6TMIBVD3RL2CMRF2FGBVOMP2I3MMEG3.gif
+ -alesiadavina-female-vampire-laugh-evil-cackle-sound-effect-552137.mp3
+ -ascii-art (1).png
+ -ascii-art.png
+ -CSCJ3IH5YWA2DCX25RN3YCR4BR2Y2ZBO.gif
+-G6674MMFI7G6QYMTVR7LAHKU3WTMFZGI.gif
+-LIGHTNING.png
+-RIFQTJT4ZKWCMN5DTBLSK6QALCNS3AYR.gif
+-Screenshot 2026-11-25 175335.1.png
+-Screenshot 2026-11-30 124636.png
+-shut_up_ghost-witchy-cackle-140925.mp3
+-Spider-Firework-Omiya-Japan.jpg
+-TIR4H4F3CXY7TRNB45R3SA6UEDEOXMI3.gif
+-u_39xav15uou-lightning-237994.mp3
+-universfield-evil-witch-laugh-140135.mp3
+-UYDJFEWFI4F4QCLJI3OHCPSP6PAAXI2X (1).gif
+-ZSIH5ZFRTLK7TIDNQ5MNTTE5ZPIPQKVM.gif
+
+ If I Had More Time:
+
+ If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
+
+
 _________
 
 Issues: not spinning gif, forgetting stylesheet not connected changing indivdual colours of words, making links invisble
@@ -70,54 +120,9 @@ gif and meme culture
 animation and loops
 
 
- Functionality:
-
- Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of video I have utilised youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
-
- Challenges Encountered:
-
- I've encountered many challenges. When first starting out I just couldn't at all make sense of how to place different things within the webpage, but thankfully it worked after several attempts, utilising CSS commands and HTML for the specific different images but text was easier as you could use h1 directly. 
-
- Making GIfs clickable because sometimes when I did the command for <a href> it just made them completley disappear I'm not sure why, but I wanted everything to be a link or interactive so I followed the brief accurately and made the experience more enjoyable and unique to the individual.
- 
- After creating autoplay especially on my first page was very glitchy, sometimes it worked, sometimes I had to reinput the code but it can be very temprimental. It is one of the last codes on the list but that was so I could place it in the bottom corner for spacing so I didn't really have an option.
-
- Additionally other spacing problems I had was when on the black page the blood kept on dispearing when I was moving the others around and couldn't get it back even how hard I tried.
-
- I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
 
 
  and this is a common theme unfortunately. 
 
- Assets I've Created and Used:
-
- -_Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
- -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
- -4TVSVHZGPUPRJUNSN6VARJUWWYCRS5BY.gif
- -327738__distillerystudio__error_01.wav
- -493549__original_sound__user-interface-glitch-faulty-error-sound-design-1.wav
- -878610__qvantor__win-jingle.wav
- -879567__boynet__short-woohoo-high-pitched-male-cheer-sfx-02.mp3
- -A6TMIBVD3RL2CMRF2FGBVOMP2I3MMEG3.gif
- -alesiadavina-female-vampire-laugh-evil-cackle-sound-effect-552137.mp3
- -ascii-art (1).png
- -ascii-art.png
- -CSCJ3IH5YWA2DCX25RN3YCR4BR2Y2ZBO.gif
--G6674MMFI7G6QYMTVR7LAHKU3WTMFZGI.gif
--LIGHTNING.png
--RIFQTJT4ZKWCMN5DTBLSK6QALCNS3AYR.gif
--Screenshot 2026-11-25 175335.1.png
--Screenshot 2026-11-30 124636.png
--shut_up_ghost-witchy-cackle-140925.mp3
--Spider-Firework-Omiya-Japan.jpg
--TIR4H4F3CXY7TRNB45R3SA6UEDEOXMI3.gif
--u_39xav15uou-lightning-237994.mp3
--universfield-evil-witch-laugh-140135.mp3
--UYDJFEWFI4F4QCLJI3OHCPSP6PAAXI2X (1).gif
--ZSIH5ZFRTLK7TIDNQ5MNTTE5ZPIPQKVM.gif
-
- If I Had More Time:
-
- If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
 
  Summary of Case Studies:
