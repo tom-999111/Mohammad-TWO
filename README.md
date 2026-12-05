@@ -9,12 +9,12 @@ For my first page initially I wanted to code lines to cross together to create l
 
 Page 2: 
 
-I added a lot more variety with in this page, which is very important to follow the brief of diverse media types. By conforming to the needs I added a forest video to make the web art more scenic and make more obvious the setting of my theme whether it is overworld or going to underworld. The one similarity between them I used the same format of two linkable options but made the text bigger to follow inspiration of a storyline for the game idea, to hunt for an exciting adventure. Different GIFS so not repetative, but using door GIF on every page as a sort of escape and the audience know some what of what they are getting themslves into.
+I added a lot more variety with in this page, which is very important to follow the brief of diverse media types. By conforming to the needs I added a forest video to make the web art more scenic and make more obvious the setting of my theme whether it is overworld or going to underworld. The one similarity between them I used the same format of two linkable options but made the text bigger to follow inspiration of a storyline for the game idea, to hunt for an exciting adventure. Different GIFs so not repetative, but using door GIF on every page as a sort of escape and the audience know some what of what they are getting themslves into.
 
 
 Page 3:
 
-Witch laughs that are looped and you can't switch off as the idea is as you get further in it gets more annoying and annoyes the user more as they have to listen repetidly whilst working out what to do. Some more gruesome GIFS to symbolise underworld again with a black background to make everything stand out more. As I found on the second page the text was hard to read so hard to add more visible colours so the white symbolises purity.
+Wicked laughs were my primal idea that are looped and you can't switch off as the idea is as you get further in, it gets more annoying thus giving the user more as they have to listen repeatidly whilst working out what to do. Ultimately having more gruesome GIFs to symbolise the underworld again with a black background to make everything stand out more. As I found on the second page the same issue of text was hard to read to add more visible colours, so the white symbolises purity.
 
 
 Page 4:
