@@ -143,13 +143,3 @@ https://tom-999111.github.io/Mohammad-TWO/week 10
 
 https://tom-999111.github.io/Mohammad-TWO/projectfile-04
 
-_________
-
-a) A link to your website hosted on GitHub Pages
-b) A brief description of your project idea, context, functionality, and any challenges encountered
-c) A summary of relevant case studies from the seminars that influenced your work
-d) A short reflection on how you would further develop the project with more time or resources
-e) A list of assets you created and any materials sourced online, such as images, sound, video, drawings, or GIFs
- 
-_____________________________
-
