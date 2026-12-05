@@ -49,6 +49,9 @@ CSS allowed me to visually connect my content via personalisation creating my ow
 
 I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like a video game with option links like them. However, not inherently.
  
+My Presentation of Ideas:
+
+-https://docs.google.com/presentation/d/1yHRWNQnuqlzvi8xNKuMlvWdrv2UCmqzasTLEN7AwAh0/edit?usp=sharing
 
 Assets I've Created and Used:
 
