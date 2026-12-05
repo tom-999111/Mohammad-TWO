@@ -58,7 +58,7 @@ I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the 
 Assets I've Created and Used:
 
 
- -_Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
+ -Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
 
  -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
  
