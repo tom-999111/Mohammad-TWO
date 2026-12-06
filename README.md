@@ -129,17 +129,31 @@ ASCII Art of Woodland
 
  -ascii-art.png
 
+ Exit GIF
+
  -CSCJ3IH5YWA2DCX25RN3YCR4BR2Y2ZBO.gif
+
+ Enter GIF
 
 -G6674MMFI7G6QYMTVR7LAHKU3WTMFZGI.gif
 
+GIMP Drawing Image of Lightning
+
 -LIGHTNING.png
+
+Try This! GIF
 
 -RIFQTJT4ZKWCMN5DTBLSK6QALCNS3AYR.gif
 
+GIF Turned Spooky Image
+
 -Screenshot 2026-11-25 175335.1.png
 
+Cave Asthestic Image
+
 -Screenshot 2026-11-30 124636.png
+
+
 
 -shut_up_ghost-witchy-cackle-140925.mp3
 
