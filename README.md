@@ -85,6 +85,7 @@ ________________________________________________________________________________
 
 **Assets I've Created and Used:**
 
+
 Multiple layered rocks image
 
  -Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
@@ -92,6 +93,7 @@ Multiple layered rocks image
  
 
  -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
+
  
  -4TVSVHZGPUPRJUNSN6VARJUWWYCRS5BY.gif
 
@@ -110,12 +112,20 @@ Error Audio File
  Celebratory Cheer
 
  -879567__boynet__short-woohoo-high-pitched-male-cheer-sfx-02.mp3
+
+ Mystical Text GIF
  
  -A6TMIBVD3RL2CMRF2FGBVOMP2I3MMEG3.gif
 
+ Vampire Cackle
+
  -alesiadavina-female-vampire-laugh-evil-cackle-sound-effect-552137.mp3
 
+ASCII Art of Rock
+
  -ascii-art (1).png
+
+ASCII Art of Woodland
 
  -ascii-art.png
 
