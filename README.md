@@ -28,7 +28,7 @@ Functionality is limited from a non-linear perspective by having links that don'
 
 For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET 1990s and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
 
-CSS allowed me to visually connect my content via personalisation creating my own online 'asthetic. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
+CSS allowed me to visually connect my content via personalisation creating my own online 'aesthetic'. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
 
 I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like a video game with option links like them. However, not inherently.
 
@@ -46,6 +46,19 @@ I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the 
 
 -https://www.w3schools.com/css/css_text.asp
 
+**Petra Cortright's Website**
+
+-https://www.petracortright.com/
+
+**Arts Meets Radical Openness Website**
+
+-https://cloud.radical-openness.org/lost.html
+
+**Julian Stallabrass: The Aesthetics of Net.Art**
+
+-https://www.jstor.org/stable/20686165?searchText=net.art&searchUri=%2Faction%2FdoBasicSearch%3FQuery%3Dnet.art%26so%3Drel&ab_segments=0%2Fbasic_search_gsv2%2Fcontrol&refreqid=fastly-default%3Ac833e80058443d4bb523d7e657df62c0
+
+Stallabrass, Julian. “THE AESTHETICS OF NET.ART.” Qui Parle, vol. 14, no. 1, 2003, pp. 49–72. JSTOR, http://www.jstor.org/stable/20686165. Accessed 6 Dec. 2026.
 
 **If I Had More Time:**
 
