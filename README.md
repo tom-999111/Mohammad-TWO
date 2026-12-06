@@ -28,7 +28,7 @@ The autoplay of audio because it doesn't always work
 
 **Context and Summary of Case Studies:**
 
-For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
+For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET 1990s and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
 
 CSS allowed me to visually connect my content via personalisation creating my own online 'asthetic. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
 
