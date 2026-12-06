@@ -18,7 +18,7 @@ Functionality is limited from a non-linear perspective by having links that don'
  
  After creating autoplay especially on my first page was very glitchy, sometimes it worked, sometimes I had to reinput the code but it can be very temprimental. It is one of the last codes on the list but that was so I could place it in the bottom corner for spacing so I didn't really have an option.
 
- Additionally other spacing problems I had was when on the black page the blood kept on dispearing when I was moving the others around and couldn't get it back even how hard I tried.
+ Additionally other spacing problems I had was when on the black page the blood kept on dispearing when I was moving the elements around and couldn't get it back even how hard I tried.
 
  I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
 
