@@ -89,13 +89,7 @@ ________________________________________________________________________________
 Multiple layered rocks image
 
  -Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
-
  
-
- -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
-
- 
- -4TVSVHZGPUPRJUNSN6VARJUWWYCRS5BY.gif
 
 Error Audio File
 
