@@ -20,7 +20,7 @@ Functionality is limited from a non-linear perspective by having links that don'
  
  After creating autoplay especially on my first page was very glitchy, sometimes it worked, sometimes I had to reinput the code but it can be very temprimental. It is one of the last codes on the list but that was so I could place it in the bottom corner for spacing so I didn't really have an option.
 
- Additionally other spacing problems I had was when on the black page the blood kept on dispearing when I was moving the elements around and couldn't get it back even how hard I tried.
+ Additionally other spacing problems I had was when on the black page the blood kept on disappearing when I was moving the elements around and couldn't get it back even how hard I tried.
 
  I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
 
@@ -30,7 +30,7 @@ For my project I followed the theorists Ted Nelson in order to create hypertext 
 
 CSS allowed me to visually connect my content via personalisation creating my own online 'aesthetic'. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
 
-I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like a video game with option links like them. However, not inherently.
+I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like, a video game with option links like them. However, not inherently.
 
 **Research Links I've Used:**
 
