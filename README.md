@@ -22,10 +22,6 @@ Functionality is limited from a non-linear perspective by having links that don'
 
  I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
 
- ------
- Issues: not spinning gif, forgetting stylesheet not connected changing indivdual colours of words, making links invisble
-The autoplay of audio because it doesn't always work
-
 **Context and Summary of Case Studies:**
 
 For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET 1990s and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
