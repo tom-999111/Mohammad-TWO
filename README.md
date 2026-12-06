@@ -153,19 +153,29 @@ Cave Asthestic Image
 
 -Screenshot 2026-11-30 124636.png
 
-
+Witch Cackle Audio
 
 -shut_up_ghost-witchy-cackle-140925.mp3
+
+Firework Images
 
 -Spider-Firework-Omiya-Japan.jpg
 
 -TIR4H4F3CXY7TRNB45R3SA6UEDEOXMI3.gif
 
+Lightning Audio
+
 -u_39xav15uou-lightning-237994.mp3
+
+Witch Laugh
 
 -universfield-evil-witch-laugh-140135.mp3
 
+Pixie Playing Card
+
 -UYDJFEWFI4F4QCLJI3OHCPSP6PAAXI2X (1).gif
+
+Enter GIF
 
 -ZSIH5ZFRTLK7TIDNQ5MNTTE5ZPIPQKVM.gif
 
