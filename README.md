@@ -85,18 +85,29 @@ ________________________________________________________________________________
 
 **Assets I've Created and Used:**
 
+Multiple layered rocks image
 
  -Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
+
+ 
 
  -al4EESLD376SQSMLMDFKQTDRGLFX7CBZNJ.gif
  
  -4TVSVHZGPUPRJUNSN6VARJUWWYCRS5BY.gif
 
+Error Audio File
+
  -327738__distillerystudio__error_01.wav
 
+ Glitch Mechanical Sound
+
  -493549__original_sound__user-interface-glitch-faulty-error-sound-design-1.wav
+
+ Celebration of Winning Jingle
  
  -878610__qvantor__win-jingle.wav
+
+ Celebratory Cheer
 
  -879567__boynet__short-woohoo-high-pitched-male-cheer-sfx-02.mp3
  
