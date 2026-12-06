@@ -1,10 +1,10 @@
 README.md File
 
-My Presentation of Ideas:
+**My Presentation of Ideas:**
 
 -https://docs.google.com/presentation/d/1yHRWNQnuqlzvi8xNKuMlvWdrv2UCmqzasTLEN7AwAh0/edit?usp=sharing
 
-Functionality:
+**Functionality:**
 
 Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of view I have utilised youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
 
@@ -24,7 +24,7 @@ Functionality is limited from a non-linear perspective by having links that don'
  Issues: not spinning gif, forgetting stylesheet not connected changing indivdual colours of words, making links invisble
 The autoplay of audio because it doesn't always work
 
- Context and Summary of Case Studies: 
+**Context and Summary of Case Studies:**
 
 For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
 
@@ -32,7 +32,7 @@ CSS allowed me to visually connect my content via personalisation creating my ow
 
 I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like a video game with option links like them. However, not inherently.
 
-Initial Page Layout:
+**Initial Page Layout:**
 
 Page 1:
 
@@ -60,7 +60,7 @@ My thought was a primarily glitchy page where the person might click on to go ba
 
 I have changed my ideas visibly with the goal and incentive of the treasure chest, for the final page which I didn't mention before, for an incentive and more error pages with resistance and struggle to get to the last page!
 
-Assets I've Created and Used:
+**Assets I've Created and Used:**
 
 
  -Liesegang_banding__in_quartzose_sandstone_(Upper_Paleozoic;_quarry_near_Crossville,_Tennessee,_USA)_2_(40280403530).jpg
@@ -111,27 +111,28 @@ Assets I've Created and Used:
 
 -ZSIH5ZFRTLK7TIDNQ5MNTTE5ZPIPQKVM.gif
 
-Research Links I've Used:
+**Research Links I've Used:**
 
 **Hyper-text Tutorial**
 
 -https://www.w3schools.com/html/html_links.asp
 
-Aligning Items
+**Aligning Items**
 
 -https://www.w3schools.com/cssref/css3_pr_align-items.php
 
-Text Formatting
+**Text Formatting**
 
 -https://www.w3schools.com/css/css_text.asp
 
 
-If I Had More Time:
+**If I Had More Time:**
 
 If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
 
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-GITHUB Repository Host GITHUB Pages:
+**GITHUB Repository Host GITHUB Pages:**
 
 https://tom-999111.github.io/Mohammad-TWO
 
